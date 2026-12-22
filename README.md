@@ -89,3 +89,9 @@ This project is intended for educational and local development use. Avoid commit
 ## Author
 
 Developed by a team of 3 members as part of the 5th-semester Software Engineering and Project Management (SEPM) project.
+
+Security
+
+- User passwords are stored using password hashing.
+- Login authentication protects access to the dashboard.
+- Each user can access only their own transaction and budget records.
