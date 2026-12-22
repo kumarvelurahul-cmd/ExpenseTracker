@@ -88,4 +88,4 @@ This project is intended for educational and local development use. Avoid commit
 
 ## Author
 
-Developed as a 5th-semester SEPM project.
+Developed by a team of 3 members as part of the 5th-semester Software Engineering and Project Management (SEPM) project.
