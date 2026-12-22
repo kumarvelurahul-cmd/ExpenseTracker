@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Transaction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h1>Edit Transaction</h1>
+
+        <form method="POST">
+
+            <label>Transaction Type</label>
+            <select name="type" required>
+                <option value="income" {% if transaction[3] == 'income' %}selected{% endif %}>Income</option>
+                <option value="expense" {% if transaction[3] == 'expense' %}selected{% endif %}>Expense</option>
+            </select>
+
+            <br><br>
+
+            <label>Title</label>
+            <input type="text" name="title" value="{{ transaction[1] }}" required>
+
+            <br><br>
+
+            <label>Amount (₹)</label>
+            <input type="number" name="amount" value="{{ transaction[2] }}" min="0.01" step="0.01" required>
+
+            <br><br>
+
+            <label>Category</label>
+            <select name="category" required>
+                {% for category in ['Food', 'Transportation', 'Shopping', 'Education', 'Entertainment', 'Healthcare', 'Bills', 'Other'] %}
+                <option value="{{ category }}" {% if transaction[4] == category %}selected{% endif %}>{{ category }}</option>
+                {% endfor %}
+            </select>
+
+            <br><br>
+
+            <label>Date</label>
+            <input type="date" name="date" value="{{ transaction[5] }}" required>
+
+            <br><br>
+
+            <button type="submit">Update Transaction</button>
+
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>

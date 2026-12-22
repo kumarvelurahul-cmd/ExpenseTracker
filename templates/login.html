@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login - Personal Expense Tracker</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h1>Welcome Back</h1>
+        <p>Login to manage your expenses.</p>
+
+        <form method="POST" action="{{ url_for('login') }}">
+
+            <label>Email</label>
+            <input type="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <br><br>
+
+            <label>Password</label>
+            <input type="password" name="password"
+                   placeholder="Enter your password" required>
+
+            <br><br>
+
+            <button type="submit">Login</button>
+
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>
